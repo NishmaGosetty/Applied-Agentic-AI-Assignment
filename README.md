@@ -34,7 +34,7 @@ Applied-Agentic-AI-Assignment
 
 ---
 
-# 📌 Assignment 1 – LLM Workflow
+# 📌 1 – LLM Workflow
 
 ### Objective
 Develop a Python program that accepts user input and generates responses using Google's Gemini Large Language Model.
@@ -52,7 +52,7 @@ Develop a Python program that accepts user input and generates responses using G
 
 ---
 
-# 📌 Assignment 2 – Prompt Chaining
+# 📌 2 – Prompt Chaining
 
 ### Objective
 Implement a multi-step LLM workflow.
@@ -79,7 +79,7 @@ Questions
 
 ---
 
-# 📌 Assignment 3 – Agentic AI
+# 📌 3 – Agentic AI
 
 ### Objective
 Build a simple AI Agent capable of planning and executing tasks.
@@ -106,7 +106,7 @@ Final Output
 
 ---
 
-# 📌 Assignment 4 – RAG (Retrieval-Augmented Generation)
+# 📌 4 – RAG (Retrieval-Augmented Generation)
 
 ### Objective
 Build a Question Answering system using PDF documents and Retrieval-Augmented Generation (RAG).
@@ -178,7 +178,7 @@ Create a `.env` file
 GEMINI_API_KEY=YOUR_API_KEY
 ```
 
-Run any assignment
+Run any task
 
 ```bash
 python app.py
